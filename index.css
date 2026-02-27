@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&family=Prompt:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Prompt", "Kanit", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-primary: #28a745; /* Green inspired by 7-11 */
+  --color-secondary: #ff8c00; /* Orange inspired by 7-11 */
+}
+
+body {
+  font-family: var(--font-sans);
+  color: #333;
+  background-color: #f8f8f8;
+}
+
